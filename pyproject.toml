@@ -1,0 +1,10 @@
+[project]
+name = "quizmanagementsystem"
+version = "0.1.0"
+description = "A Backend Quiz Management System built with FastAPI, PostgreSQL, SQLAlchemy, and JWT Authentication."
+readme = "README.md"
+authors = [
+    { name = "Elham Jalilian", email = "elhamjln1372@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = []
