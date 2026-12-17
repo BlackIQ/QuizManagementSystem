@@ -1,21 +1,24 @@
-from pydantic import BaseModel
-from typing import Optional
-from datetime import datetime
+# Libs
+from datetime import datetime  # Datetime
+from typing import Optional  # Types
+
+# Application
+from app.base.schema import BaseSchema  # Base: Schema
 
 
-class SubmissionCreate(BaseModel):
+class SubmissionCreate(BaseSchema):
     team_id: int
     question_id: int
     selected_option_id: int
 
 
-class SubmissionUpdate(BaseModel):
+class SubmissionUpdate(BaseSchema):
     answer: Optional[str] = None
     score: Optional[float] = None
     is_final: Optional[bool] = None
 
 
-class SubmissionResponse(BaseModel):
+class SubmissionResponse(BaseSchema):
     id: int
     team_id: int
     question_id: int
@@ -23,6 +26,3 @@ class SubmissionResponse(BaseModel):
     score: float
     is_final: bool
     submitted_at: datetime
-
-    class Config:
-        from_attributes = True

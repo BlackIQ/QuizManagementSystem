@@ -1,18 +1,22 @@
-from pydantic import BaseModel, EmailStr
+# Libs
+from pydantic import EmailStr  # Pydantic
+
+# Application
+from app.base.schema import BaseSchema  # Base: Schema
 
 
-class UserRegister(BaseModel):
+class UserRegister(BaseSchema):
     full_name: str
     username: str
     email: EmailStr
     password: str
 
 
-class UserLogin(BaseModel):
+class UserLogin(BaseSchema):
     username: str
     password: str
 
 
-class Token(BaseModel):
+class Token(BaseSchema):
     access_token: str
     token_type: str
