@@ -7,6 +7,7 @@ The project provides a complete RESTful API that allows administrators to manage
 The application follows a layered architecture and uses PostgreSQL as the primary database while implementing secure authentication with JWT.
 
 ---
+
 ## API Preview
 
 ![Swagger Documentation](images/swagger.png)
@@ -35,18 +36,19 @@ The application follows a layered architecture and uses PostgreSQL as the primar
 
 ## Technologies
 
-| Category | Technologies |
-|----------|--------------|
-| Language | Python |
-| Framework | FastAPI |
-| Database | PostgreSQL |
-| ORM | SQLAlchemy |
-| Authentication | JWT + OAuth2 |
+| Category          | Technologies      |
+| ----------------- | ----------------- |
+| Language          | Python            |
+| Framework         | FastAPI           |
+| Database          | PostgreSQL        |
+| ORM               | SQLAlchemy        |
+| Authentication    | JWT + OAuth2      |
 | API Documentation | Swagger (OpenAPI) |
-| Migration | Alembic |
-| Version Control | Git & GitHub |
+| Migration         | Alembic           |
+| Version Control   | Git & GitHub      |
 
 ---
+
 ## Project Architecture
 
 The project is designed using a layered architecture to improve maintainability, readability, and scalability.
@@ -128,8 +130,7 @@ Interactive API documentation is available through Swagger UI.
 http://127.0.0.1:8000/docs
 ```
 
-The API supports all CRUD operations for the main entities.
----
+## The API supports all CRUD operations for the main entities.
 
 # Future Improvements
 
